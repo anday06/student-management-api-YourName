@@ -1,0 +1,16 @@
+[
+  {
+    "studentId": "B21DCCN001",
+    "fullName": "Nguyen Van A",
+    "dateOfBirth": "2000-01-01",
+    "averageScore": 8.5,
+    "className": "K64-CNTT-A"
+  },
+  {
+    "studentId": "B21DXX009",
+    "fullName": "Hello World",
+    "dateOfBirth": "2001-01-01",
+    "averageScore": 9,
+    "className": "KXD-A"
+  }
+]
